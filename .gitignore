@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Internal Claude Design handoff bundle - kept locally, not part of the public deliverable
+design/

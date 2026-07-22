@@ -1,0 +1,239 @@
+{
+ "meta": {
+  "total": 4255,
+  "parameters": {
+   "filters": "ACTIVE:1",
+   "fields": "NAME,CERT,ASSET,CITY,STALP",
+   "limit": "20"
+  },
+  "index": {
+   "name": "institutions_20260721143522",
+   "createTimestamp": "2026-07-21T17:35:09Z"
+  }
+ },
+ "data": [
+  {
+   "data": {
+    "CITY": "Columbus",
+    "ASSET": 4016571000,
+    "CERT": 628,
+    "STALP": "OH",
+    "NAME": "JPMorgan Chase Bank, National Association",
+    "ID": "628"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Charlotte",
+    "ASSET": 2672192000,
+    "CERT": 3510,
+    "STALP": "NC",
+    "NAME": "Bank of America, National Association",
+    "ID": "3510"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Sioux Falls",
+    "ASSET": 1933622000,
+    "CERT": 7213,
+    "STALP": "SD",
+    "NAME": "Citibank, National Association",
+    "ID": "7213"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Sioux Falls",
+    "ASSET": 1852239000,
+    "CERT": 3511,
+    "STALP": "SD",
+    "NAME": "Wells Fargo Bank, National Association",
+    "ID": "3511"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "New York",
+    "ASSET": 751776000,
+    "CERT": 33124,
+    "STALP": "NY",
+    "NAME": "Goldman Sachs Bank USA",
+    "ID": "33124"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Cincinnati",
+    "ASSET": 683379960,
+    "CERT": 6548,
+    "STALP": "OH",
+    "NAME": "U.S. Bank National Association",
+    "ID": "6548"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Mclean",
+    "ASSET": 672010000,
+    "CERT": 4297,
+    "STALP": "VA",
+    "NAME": "Capital One, National Association",
+    "ID": "4297"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Wilmington",
+    "ASSET": 567948516,
+    "CERT": 6384,
+    "STALP": "DE",
+    "NAME": "PNC Bank, National Association",
+    "ID": "6384"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Charlotte",
+    "ASSET": 541180000,
+    "CERT": 9846,
+    "STALP": "NC",
+    "NAME": "Truist Bank",
+    "ID": "9846"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "New York",
+    "ASSET": 467349000,
+    "CERT": 639,
+    "STALP": "NY",
+    "NAME": "The Bank of New York Mellon",
+    "ID": "639"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Salt Lake City",
+    "ASSET": 391305000,
+    "CERT": 32992,
+    "STALP": "UT",
+    "NAME": "Morgan Stanley Bank, National Association",
+    "ID": "32992"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Boston",
+    "ASSET": 386546000,
+    "CERT": 14,
+    "STALP": "MA",
+    "NAME": "State Street Bank and Trust Company",
+    "ID": "14"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Wilmington",
+    "ASSET": 345610767,
+    "CERT": 18409,
+    "STALP": "DE",
+    "NAME": "TD Bank, National Association",
+    "ID": "18409"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Cincinnati",
+    "ASSET": 296118000,
+    "CERT": 6672,
+    "STALP": "OH",
+    "NAME": "Fifth Third Bank, National Association",
+    "ID": "6672"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Columbus",
+    "ASSET": 284135374,
+    "CERT": 6560,
+    "STALP": "OH",
+    "NAME": "The Huntington National Bank",
+    "ID": "6560"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Chicago",
+    "ASSET": 251964731,
+    "CERT": 16571,
+    "STALP": "IL",
+    "NAME": "BMO Bank National Association",
+    "ID": "16571"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Westlake",
+    "ASSET": 242914000,
+    "CERT": 57450,
+    "STALP": "TX",
+    "NAME": "Charles Schwab Bank, SSB",
+    "ID": "57450"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Purchase",
+    "ASSET": 241388000,
+    "CERT": 34221,
+    "STALP": "NY",
+    "NAME": "Morgan Stanley Private Bank, National Association",
+    "ID": "34221"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Raleigh",
+    "ASSET": 235521000,
+    "CERT": 11063,
+    "STALP": "NC",
+    "NAME": "First-Citizens Bank & Trust Company",
+    "ID": "11063"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "CITY": "Providence",
+    "ASSET": 227134099,
+    "CERT": 57957,
+    "STALP": "RI",
+    "NAME": "Citizens Bank, National Association",
+    "ID": "57957"
+   },
+   "score": 0
+  }
+ ],
+ "totals": {
+  "count": 4255
+ }
+}
